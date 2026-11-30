@@ -61244,7 +61244,7 @@
   "delivery": {
     "batch_id": "1b9f2c378651b6619406282e",
     "run_id": "daily-f44c8df50194a001366a2591",
-    "updated_at": "2026-11-30T09:46:47+00:00",
+    "updated_at": "2026-11-30T09:53:21+00:00",
     "profile_version": "992927a1524b59b3",
     "papers": [
       {
@@ -61260,7 +61260,12 @@
           "cs.CV",
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Ziyuan Zhao",
+            "affiliation": "Mohamed bin Zayed University of Artificial Intelligence"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61270,7 +61275,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "neural state engine",
           "game simulation",
@@ -61327,7 +61332,20 @@
           "cs.RO",
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yiming Ren",
+            "affiliation": "ShanghaiTech University"
+          },
+          {
+            "author": "Yichuan Yu",
+            "affiliation": "Nanyang Technological University"
+          },
+          {
+            "author": "Aoru Xue",
+            "affiliation": "Shanghai University of Sport"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61337,7 +61355,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "humanoid tennis",
           "point achieves",
@@ -61397,7 +61415,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "late-window fvd",
           "seven-view fvd",
@@ -61447,7 +61465,20 @@
           "cs.CE",
           "cs.LG"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Humza Nusrat",
+            "affiliation": "Department of Radiation Oncology, Henry Ford Health, Detroit, Michigan, USA"
+          },
+          {
+            "author": "Omar Nusrat",
+            "affiliation": "Department of Radiology, Michigan State University, East Lansing, Michigan, USA"
+          },
+          {
+            "author": "",
+            "affiliation": "Toronto Metropolitan University, Toronto, Ontario, Canada"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61457,7 +61488,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "ev",
           "c64",
@@ -61517,7 +61548,20 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yihang Luo",
+            "affiliation": "S-Lab, Nanyang Technological University"
+          },
+          {
+            "author": "Zunnan Xu",
+            "affiliation": "Imperial College London"
+          },
+          {
+            "author": "Shangchen Zhou",
+            "affiliation": "University of Oxford"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61527,7 +61571,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "physical properties",
           "context views",
@@ -61585,7 +61629,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "additionally report dispersion",
           "bound provides diagnostic",
@@ -61637,7 +61681,32 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Haiyan Qin",
+            "affiliation": "Beihang University Beijing China"
+          },
+          {
+            "author": "Rui Wan",
+            "affiliation": "Jingjinji National Center of Technology Innovation Beijing China"
+          },
+          {
+            "author": "Jinchen Han",
+            "affiliation": "Fudan University Shanghai China"
+          },
+          {
+            "author": "Shulin Zeng",
+            "affiliation": "Shanghai Innovation Institute Shanghai China"
+          },
+          {
+            "author": "Guohao Dai",
+            "affiliation": "Shanghai Jiao Tong University Shanghai China"
+          },
+          {
+            "author": "Yu Wang",
+            "affiliation": "Tsinghua University Beijing China"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61647,7 +61716,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "complete inference",
           "verified changes",
@@ -61697,7 +61766,12 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Po-Heng Chen",
+            "affiliation": "Google Google DeepMind"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61707,7 +61781,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "matnwm",
           "cost estimates",
@@ -61773,7 +61847,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "simulated feedback",
           "language agents",
@@ -61833,7 +61907,12 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Zoooo Team",
+            "affiliation": "Banana Lab, HKUST, Stanford University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61843,7 +61922,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "social world",
           "accumulate experiences develop",
@@ -61895,7 +61974,20 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Cong Feng",
+            "affiliation": "Harbin Institute of Technology"
+          },
+          {
+            "author": "Jiakai Wang",
+            "affiliation": "Zhongguancun Laboratory"
+          },
+          {
+            "author": "Haozheng Wang",
+            "affiliation": "Beihang University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61905,7 +61997,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "occupancy simulator",
           "diverse traffic",
@@ -61960,7 +62052,20 @@
           "cs.AI",
           "cs.CL"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Jiahao Lu",
+            "affiliation": "Shanghai Innovation Institute"
+          },
+          {
+            "author": "Shicheng Fang",
+            "affiliation": "Fudan University"
+          },
+          {
+            "author": "Jiajun Chen",
+            "affiliation": "Suzhou University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -61970,7 +62075,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "embodied task agent",
           "grand theft auto",
@@ -62021,7 +62126,24 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Bowen Jing",
+            "affiliation": "Xi'an Jiaotong University"
+          },
+          {
+            "author": "Haoyun Tang",
+            "affiliation": "King's College London"
+          },
+          {
+            "author": "Ruiyang Hao",
+            "affiliation": "Southeast University"
+          },
+          {
+            "author": "Chenchen Ge",
+            "affiliation": "The University of Hong Kong"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62031,7 +62153,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "accident evidence",
           "crashdojo",
@@ -62080,7 +62202,20 @@
           "cs.RO",
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Halid A. Kadi",
+            "affiliation": "Department of Computer Science, University of York."
+          },
+          {
+            "author": "John Oyekan",
+            "affiliation": "School of Computer Science, University of St Andrews."
+          },
+          {
+            "author": "Kasim Terzic",
+            "affiliation": "Loughborough University."
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62090,7 +62225,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "garment flattening",
           "pick-and-place garment",
@@ -62139,7 +62274,12 @@
           "cs.CV",
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Nicolas Schischka",
+            "affiliation": "University of Freiburg"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62149,7 +62289,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "semantic occupancy world",
           "pseudoworld",
@@ -62199,7 +62339,16 @@
           "cs.LG",
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Mingxuan Li",
+            "affiliation": "Columbia University"
+          },
+          {
+            "author": "Kai-Zhan Lee",
+            "affiliation": "Google DeepMind"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62209,7 +62358,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "counterfactual debugging",
           "transfer gap",
@@ -62260,7 +62409,16 @@
           "cs.CV",
           "cs.LG"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yingwei Song",
+            "affiliation": "University of Arizona"
+          },
+          {
+            "author": "Tony Zhu",
+            "affiliation": "Tsinghua University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62270,7 +62428,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "streaming video diffusion",
           "attention directly",
@@ -62317,7 +62475,16 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Xilun Chen",
+            "affiliation": "The Chinese University of Hong Kong, Shenzhen"
+          },
+          {
+            "author": "Roozbeh Mottaghi",
+            "affiliation": "University of Washington"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62327,7 +62494,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "anchor tokens",
           "achieves near-oracle solutions",
@@ -62393,7 +62560,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "sego-wam",
           "appearance prediction",
@@ -62443,7 +62610,16 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Kailai Sun",
+            "affiliation": "MIT"
+          },
+          {
+            "author": "Xiaochen Chang",
+            "affiliation": "Renlab AI"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62453,7 +62629,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "socialdreamer",
           "ego agent",
@@ -62503,7 +62679,40 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yao Tong",
+            "affiliation": "Hangzhou Institute for Advanced Study"
+          },
+          {
+            "author": "Jiaxin Qi",
+            "affiliation": "University of Chinese Academy of Sciences"
+          },
+          {
+            "author": "Yan Cui",
+            "affiliation": "Computer Network Information Center"
+          },
+          {
+            "author": "Yuhua Zheng",
+            "affiliation": "Chinese Academy of Sciences"
+          },
+          {
+            "author": "Jianqiang Huang",
+            "affiliation": "Computer Network Information Center Chinese Academy of Sciences Beijing, China Yan Cui"
+          },
+          {
+            "author": "",
+            "affiliation": "Hangzhou Institute for Advanced Study University of Chinese Academy of Sciences Hangzhou, China Yuhua Zheng"
+          },
+          {
+            "author": "",
+            "affiliation": "Hangzhou Institute for Advanced Study University of Chinese Academy of Sciences Hangzhou, China Jianqiang Huang"
+          },
+          {
+            "author": "",
+            "affiliation": "Computer Network Information Center Chinese Academy of Sciences Beijing, China"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62513,7 +62722,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "self-constructed code world",
           "autonomous physics",
@@ -62563,7 +62772,12 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yifeng Shi",
+            "affiliation": "Ke Holdings Inc."
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62573,7 +62787,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "world-r0",
           "causal updates",
@@ -62625,7 +62839,16 @@
           "Yan-Pei Cao",
           "Lu Sheng"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Ming Lin",
+            "affiliation": "Beihang University VAST University of Hong Kong"
+          },
+          {
+            "author": "Li Yin",
+            "affiliation": "Tsinghua University Central University of Finance and Economics"
+          }
+        ],
         "abstract": "Code-driven world models use coding agents and engines to control world evolution, while video models synthesize appearance. However, persistent world state alone does not ensure consistent appearance beyond a streaming renderer's recent context. We present MemoRenderer, a generative world renderer with geometry-aligned visual memory. Engine-provided normal and instance maps constrain scene structure, while world coordinate maps (WCMs) and instance-level canonical coordinate maps (CCMs) establish surface correspondences across viewpoints and object motion. Code-driven retrieval uses these correspondences to select historical patches as memory context, achieving better appearance consistency than learnable memory baselines under the same conditioning. To avoid searching an ever-growing history, a persistent, instance-based memory bank deduplicates historical observations and stores key-value entries from completed chunks. Subsequent chunks search only this bank, reducing retrieval overhead during inference. We introduce CodeMemBench to evaluate visual memory in static scenes and dynamic code-driven worlds. Experiments show improved contextual appearance consistency over recent generative renderers.",
         "categories": [
           "cs.CV"
@@ -62641,7 +62864,7 @@
           "arxiv"
         ],
         "listing_date": "2026-11-30",
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "code-driven",
           "coordinate maps",
@@ -62692,7 +62915,16 @@
           "cs.LG",
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Mengye Ren",
+            "affiliation": "New York University"
+          },
+          {
+            "author": "Ying Wang",
+            "affiliation": "AMI Labs"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62702,7 +62934,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "learns latent maps",
           "svreg",
@@ -62759,7 +62991,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "attention window",
           "first visit",
@@ -62806,7 +63038,12 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Wouter W. L. Nuijten",
+            "affiliation": "Eindhoven University of Technology"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62816,7 +63053,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "expected free energy",
           "active inference",
@@ -62878,7 +63115,32 @@
           "cs.RO",
           "cs.SD"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Angel Villar-Corrales",
+            "affiliation": "Meta Superintelligence Labs"
+          },
+          {
+            "author": "Phillip Rust",
+            "affiliation": "Hebrew University of Jerusalem"
+          },
+          {
+            "author": "Or Tal",
+            "affiliation": "New York University"
+          },
+          {
+            "author": "Revant Teotia",
+            "affiliation": "University of Copenhagen"
+          },
+          {
+            "author": "Dongyan Lin",
+            "affiliation": "Université Paris Dauphine-PSL"
+          },
+          {
+            "author": "Jiaang Li",
+            "affiliation": "École des hautes études en sciences sociales"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62888,7 +63150,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "shared time axis",
           "jep-av",
@@ -62945,7 +63207,16 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Hui Liu",
+            "affiliation": "The Hong Kong University of Science and Technology"
+          },
+          {
+            "author": "Fangqi Zhu",
+            "affiliation": "The Chinese University of Hong Kong, Shenzhen"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -62955,7 +63226,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "groundeddream",
           "policy evaluation",
@@ -63010,7 +63281,12 @@
           "Zhaoxiang Zhang",
           "Jiaheng Liu"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Jiaming Wang",
+            "affiliation": "HKUST"
+          }
+        ],
         "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
         "categories": [
           "cs.CV"
@@ -63026,7 +63302,7 @@
           "arxiv"
         ],
         "listing_date": "2026-11-30",
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "camera responses",
           "causal validity",
@@ -63140,7 +63416,12 @@
           "cs.CV",
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Alara Dirik",
+            "affiliation": "Imperial College London"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -63150,7 +63431,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "dexterous world",
           "hand trajectories",
@@ -63237,7 +63518,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "apollo world",
           "interactions support",
@@ -63288,7 +63569,12 @@
           "cs.CV",
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "JunGyu Lee",
+            "affiliation": "Yonsei University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -63298,7 +63584,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "attribute-aware crowd generation",
           "scene maps",
@@ -63359,7 +63645,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "dynamic graph generation",
           "dygdi",
@@ -63415,7 +63701,12 @@
           "cs.CV",
           "cs.GR"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Hongwei Fan",
+            "affiliation": "CFCS, School of Computer Science, Peking University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -63425,7 +63716,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "multi-view robot demonstrations",
           "human hand poses",
@@ -63474,7 +63765,12 @@
           "Si Liu",
           "Anyi Rao"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Hohin Kwan",
+            "affiliation": "HKUST MMLab Beihang University Tsinghua University Peking University †"
+          }
+        ],
         "abstract": "Large language models increasingly create visual content by writing code, and motion-graphics videos are a natural target: many are already produced as programs in HTML, SVG, Canvas, or this http URL. Code makes a video editable, yet no benchmark tests whether a model can recreate a video from pixels alone and then edit its own program on request. We introduce ReelCodeBench, a benchmark for code-based video reconstruction and editing. Given only a reference video, a model writes a program that reproduces it, and then edits that program following a natural-language instruction. ReelCodeBench contains 420 videos, ranging from few-second motion clips to three-minute explainer animations across six content types and six visual forms, each paired with an editing task, for 844 edit requirements organized into a Where/When/How taxonomy of spatial, temporal, and appearance edits. Since edited videos have no ground truth, we score each task with a rubric answered by a vision-language model from rendered frames: completion questions for each change inside its time window, keep items for content that must stay unchanged, and an overall quality rating. This separates missed edits, wrong edits, and collateral damage. Evaluating sixteen code-generating models and two diffusion video generation models, we find that reconstruction errors carry into editing, that motion and timing are the main bottleneck in both stages, and that even the best editor keeps only about 60% of what it should.",
         "categories": [
           "cs.CV"
@@ -63490,7 +63786,7 @@
           "arxiv"
         ],
         "listing_date": "2026-11-30",
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "reelcodebench",
           "benchmark tests whether",
@@ -63542,7 +63838,12 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Jia Li",
+            "affiliation": "Monash University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -63552,7 +63853,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "consistent indoor video",
           "spatial scaffold",
@@ -63600,7 +63901,24 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Guolin Huang",
+            "affiliation": "College of Computer Science"
+          },
+          {
+            "author": "Wenting Chen",
+            "affiliation": "Shenzhen University"
+          },
+          {
+            "author": "Linlin Shen",
+            "affiliation": "Stanford University"
+          },
+          {
+            "author": "",
+            "affiliation": "Stanford, California, USA"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -63610,7 +63928,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "interactive policy graph",
           "policy graph optimization",
@@ -63659,7 +63977,12 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Jiawei Zhang",
+            "affiliation": "Northwestern University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -63669,7 +63992,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "human inertial transformer",
           "activity labels",
@@ -63735,7 +64058,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "oraldetect",
           "oral",
@@ -63782,7 +64105,12 @@
           "Alan Zhao",
           "Ran Zhang"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Zhiyang Guo",
+            "affiliation": "University of California"
+          }
+        ],
         "abstract": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage. However, existing methods lack real-time visual feedback, limit editing flexibility, and struggle with precise spatiotemporal control, while scarce real-world pairs hinder realistic generation. To address these challenges, we present FiatLux, an interactive video relighting system built around Lightgram---a pixel-aligned video of approximate direct-lighting responses rendered with a standardized material on a screen-space proxy. By driving both real-time shader previews and generative conditioning, lightgrams enable rapid iteration across diverse light types and 3D trajectories. Leveraging this aligned representation, we formulate relighting as in-context video generation and introduce interleaved RoPE alignment to enforce spatiotemporal consistency across input and target streams. To train under limited real-world supervision, we propose reciprocal illumination learning, which jointly optimizes a unified model on relighting, lightgram extraction, and incremental light addition and subtraction. Its three-stage curriculum first establishes illumination grounding on synthetic pairs, then introduces incremental editing before adapting to real-world videos using the model's own lightgram estimates. Extensive experiments show that our method outperforms evaluated baselines while producing realistic, temporally coherent results across diverse real-world scenes.",
         "categories": [
           "cs.CV"
@@ -63798,7 +64126,7 @@
           "arxiv"
         ],
         "listing_date": "2026-11-30",
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "video relighting",
           "reciprocal illumination",
@@ -63851,7 +64179,20 @@
           "cs.LG",
           "q-bio.QM"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Zhonghao Liu",
+            "affiliation": "University of California, San Francisco"
+          },
+          {
+            "author": "Hanxue Gu",
+            "affiliation": "Nanjing Medical University"
+          },
+          {
+            "author": "Yu-Dong Zhang",
+            "affiliation": "The First Affiliated Hospital of Soochow University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -63861,7 +64202,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "prostate mri",
           "cspca",
@@ -63909,7 +64250,16 @@
           "cs.AI",
           "q-fin.GN"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "A. Orhun Gun",
+            "affiliation": "Accounting AI Research Lab"
+          },
+          {
+            "author": "",
+            "affiliation": "Carnegie Mellon University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -63919,7 +64269,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "label rules",
           "acceptance section",
@@ -63989,7 +64339,7 @@
           "arxiv"
         ],
         "listing_date": "2026-11-30",
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "agent-native foundation stack",
           "programmable worlds",
@@ -64040,7 +64390,12 @@
           "cs.AI",
           "cs.CL"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Rohin Manvi",
+            "affiliation": "UC Berkeley"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -64050,7 +64405,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "token-level credit assignment",
           "value functions",
@@ -64108,7 +64463,32 @@
           "cs.CV",
           "cs.SD"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Saksham Singh Kushwaha",
+            "affiliation": "The University of Texas at Dallas"
+          },
+          {
+            "author": "Preet Mukeshkumar Sojitra",
+            "affiliation": "ELLIS Institute Finland"
+          },
+          {
+            "author": "Ahnaf Adib",
+            "affiliation": "Aalto University"
+          },
+          {
+            "author": "Weiguo Pian",
+            "affiliation": "Stony Brook University"
+          },
+          {
+            "author": "Harsh Singh",
+            "affiliation": "University of Toronto"
+          },
+          {
+            "author": "Zijun Cui",
+            "affiliation": "NVIDIA"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -64118,7 +64498,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "audio-visual correspondence",
           "audio-visual generation",
@@ -64183,7 +64563,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "point tracking",
           "benchmarkreal",
@@ -64241,7 +64621,24 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Hu Fu",
+            "affiliation": "School of Artificial Intelligence and Automation, Huazhong University of Science and Technology, Wuhan"
+          },
+          {
+            "author": "Junjie Huang",
+            "affiliation": "National Key Laboratory of Multispectral Information Intelligent Processing Technology"
+          },
+          {
+            "author": "Fang Li",
+            "affiliation": "Beijing Key Laboratory of Intelligent Driving Foundation Models and Simulation"
+          },
+          {
+            "author": "Zhixiang Duan",
+            "affiliation": "Fangzhen Li Wei Li Bing Wang Guang Chen Yihua Tan Zehan Zhang Hangjun Ye, School of Artificial Intelligence and Automation, Huazhong University of Science and Technology, Wuhan, National Key Laboratory of Multispectral Information Intelligent Processing Technology, Xiaomi EV, Beijing Key Laboratory of Intelligent Driving Foundation Models and Simulation"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -64251,7 +64648,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "sgmr",
           "sgmr achieves",
@@ -64304,7 +64701,20 @@
           "cs.RO",
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Pengna Li",
+            "affiliation": "Institute of Artificial Intelligence and Robotics, Xi'an Jiaotong University"
+          },
+          {
+            "author": "Kangyi Wu",
+            "affiliation": "Institute of Automation, Chinese Academy of Sciences"
+          },
+          {
+            "author": "Yucheng Wang",
+            "affiliation": "Renmin University of China"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -64314,7 +64724,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "generalist navigation",
           "specialist foundation",
@@ -64363,7 +64773,12 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Mohamed Ebbed",
+            "affiliation": "University of Bonn Lamarr Institute Max Planck Institute for Informatics, SIC"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-11-30",
         "listing_date": "2026-11-30",
@@ -64373,7 +64788,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "most accurate surfaces",
           "flow fields",
