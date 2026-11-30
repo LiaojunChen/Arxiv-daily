@@ -1,7 +1,7 @@
 {
   "version": 2,
   "created_at": "2026-06-02T00:00:00Z",
-  "updated_at": "2026-11-30T11:22:34+00:00",
+  "updated_at": "2026-11-30T16:52:00+00:00",
   "keywords": [
     {
       "term": "world model",
@@ -334,9 +334,9 @@
   ],
   "last_run": {},
   "runs": {
-    "daily-0262db463c4a8a7c9a061896": {
-      "run_id": "daily-0262db463c4a8a7c9a061896",
-      "generated_at": "2026-11-30T11:22:34+00:00",
+    "daily-4d3e654e66350da4a47c7108": {
+      "run_id": "daily-4d3e654e66350da4a47c7108",
+      "generated_at": "2026-11-30T16:52:00+00:00",
       "selected_ids": [
         "2611.37049",
         "2611.36413",
@@ -14965,6 +14965,48 @@
             "bit weights",
             "basis retains far",
             "combines two ideas"
+          ],
+          "matched_keywords": []
+        },
+        "2611.34529": {
+          "title": "AliceAI-Foundation-80B-A3B-Base",
+          "abstract": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under the Apache 2.0 license. The model combines Kimi Delta Attention with full attention, uses Attention Residuals, and is trained with Muon. Training comprises general pretraining on 17.5 trillion tokens, two context-extension stages, and a dedicated stage for reasoning and agentic interaction. We describe the data collection and augmentation pipelines, evaluation protocols, architectural ablations, and scaling-law experiments. We identify the limitations of held-out training loss as a proxy for downstream performance and introduce an auxiliary loss on mixture-of-experts outputs to stabilize training at the predicted learning rate. Domain-specific data selection and augmentation improve factual knowledge, mathematics, and programming skills, while agent trajectories introduced during pretraining improve performance on agentic benchmarks after supervised fine-tuning. In zero-shot reasoning evaluation, the model achieves leading results among open base models of comparable size, with 88.7% pass@8 on IMO-AnswerBench and 82.9% pass@8 on LiveCodeBench v5-v6. To evaluate Russian-language factual knowledge, we introduce and release two benchmarks with their evaluation protocols: WikiWebFacts, which tests short factual questions drawn from encyclopedic sources and search queries, and HardMultiQA, which tests more demanding factual questions inspired by user interactions. Our model scores 86.5% on WikiWebFacts and 67.9% on HardMultiQA, compared with 83.2% and 65.4% for DeepSeek-V4-Flash-Base (284B total and 13B active parameters) and 72.8% and 54.5% for Nemotron-3-Super-120B-A12B-Base (120B total and 12B active parameters), outperforming both larger models on these benchmarks.",
+          "categories": [],
+          "keywords": [
+            "active parameters",
+            "factual knowledge",
+            "factual questions",
+            "active parameters outperforming",
+            "active parameters per",
+            "agent trajectories introduced"
+          ],
+          "matched_keywords": []
+        },
+        "2611.36611": {
+          "title": "Iris Content Guard: Conversation Review at Scale",
+          "abstract": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight safety classifier that scores user requests and assistant responses across 14 harm categories in a single forward pass, reading no policy prompt and generating no text. We built ICG by pruning an in-house mixture-of-experts language model to 18 layers (28.7B total parameters, 3.2B active per token) and fine-tuning it on labeled conversations and soft targets distilled from a larger teacher model. Because ICG outputs continuous scores rather than written verdicts, teams can set a threshold to match their false-positive budget. On our Iris Safety Evaluations (ISE) benchmark, ICG achieves higher F1 than all seven open safeguard and general-purpose models we tested, reaching 88.8% on requests and 89.0% on responses while using about 2 to 14 times less compute per item. When each model may flag at most 5% of safe items, ICG catches 78.6% of harmful requests and 93.2% of harmful responses, ahead of 66.1% and 65.7% for the next best models; prompted reasoning models drop sharply under this limit because their verdict probabilities cluster near 0 or 1. Across ten public safety benchmarks filtered for agreement with our policy, ICG leads all specialized classifiers and matches much larger reasoning models at a fraction of their compute. We release ICG's weights under the Apache 2.0 license.",
+          "categories": [],
+          "keywords": [
+            "iris content guard",
+            "icg",
+            "achieves higher f1",
+            "active per token",
+            "ai assistants need",
+            "assistants need classifier"
+          ],
+          "matched_keywords": []
+        },
+        "2611.36185": {
+          "title": "Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators",
+          "abstract": "We compare the efficacy and distributional effects of supervised fine-tuning (SFT) and reinforcement learning (RL) post-training for PlasmidGPT, a foundation model for whole-plasmid generation, using Group Relative Policy Optimization (GRPO) for the RL model. Using a biologically motivated reward function encoding functional annotations, length constraints, and repeat penalties, the RL model achieves a 71.6% quality-control pass rate across 8 prompts on 4,000 sequences, compared to 4.3% for the pretrained baseline and 11.0% for SFT. A five-model reward ablation identifies the cassette arrangement bonus, which rewards correct promoter->CDS->terminator ordering, as the critical reward component. Rejection-sampling baselines indicate that the gain is not recovered by sampling up to K=64 candidates from the base model (54.5%), while matching single-sample RL requires 16times more rejection samples from SFT.\n  Beyond directly optimized features, RL-generated sequences converge toward real plasmid distributions in 3-mer composition and minimum free energy density, neither of which is directly optimized by the reward function. Minimum free energy density independently converges to the real-plasmid regime under both SFT and RL despite these being parallel post-training paths. On 29 curated non-Addgene held-out plasmids, RL improves per-token continuation log-likelihood over the pretrained baseline on all 29 sequences (mean Δ= +0.83 nats), though SFT achieves higher predictive log-likelihood (-7.35 vs. -8.16 nats).",
+          "categories": [],
+          "keywords": [
+            "free energy density",
+            "minimum free energy",
+            "directly optimized",
+            "pretrained baseline",
+            "reward function",
+            "achieves higher predictive"
           ],
           "matched_keywords": []
         },
@@ -51683,8 +51725,8 @@
             "pavement distress",
             "images collected",
             "perspective correction",
-            "large volumes",
             "vehicle camera",
+            "large volumes",
             "camera calibration"
           ],
           "matched_keywords": []
@@ -53853,8 +53895,8 @@
           "keywords": [
             "recognizable harm-category cues",
             "child safety",
-            "harm categories",
             "child-safety",
+            "harm categories",
             "assessing child safety",
             "beyond prompt heuristics"
           ],
