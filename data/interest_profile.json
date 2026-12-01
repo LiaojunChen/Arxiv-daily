@@ -3117,8 +3117,8 @@
   },
   "delivery": {
     "batch_id": "47d8bc1e5a3eda252bb791cb",
-    "run_id": "daily-7c014c042ef7ac487a367720",
-    "updated_at": "2026-12-01T17:23:45+00:00",
+    "run_id": "daily-c2545fa41a4592e46a403005",
+    "updated_at": "2026-12-01T17:32:13+00:00",
     "profile_version": "992927a1524b59b3",
     "papers": [
       {
@@ -6794,7 +6794,8 @@
         "unseen task configurations": 0.7325,
         "liked_papers": 6.851025,
         "zotero": 6.851025
-      }
+      },
+      "reused_batch": true
     }
   },
   "positive_examples": {
