@@ -3118,7 +3118,7 @@
   "delivery": {
     "batch_id": "47d8bc1e5a3eda252bb791cb",
     "run_id": "daily-7c014c042ef7ac487a367720",
-    "updated_at": "2026-12-01T17:17:35+00:00",
+    "updated_at": "2026-12-01T17:23:45+00:00",
     "profile_version": "992927a1524b59b3",
     "papers": [
       {
@@ -3134,7 +3134,12 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Ao Tian",
+            "affiliation": "University of Science and Technology of China"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3144,7 +3149,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "bridgedata v2",
           "cumulative displacement",
@@ -3194,7 +3199,24 @@
           "cs.LG",
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "William Huang",
+            "affiliation": "Department of Computer Science"
+          },
+          {
+            "author": "Benjamin Freed",
+            "affiliation": "Yale University"
+          },
+          {
+            "author": "Howie Choset",
+            "affiliation": "Robotics Institute"
+          },
+          {
+            "author": "",
+            "affiliation": "Carnegie Mellon University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3204,7 +3226,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "temporally abstract bisimulation",
           "abstract state",
@@ -3256,7 +3278,20 @@
           "cs.LG",
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Shicheng Yin",
+            "affiliation": "Sun Yat-sen University"
+          },
+          {
+            "author": "Yueyang Ou",
+            "affiliation": "Tianjin University"
+          },
+          {
+            "author": "Chen Ming Chun",
+            "affiliation": "X-Era AI Lab"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3266,7 +3301,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "four logged",
           "frozen vision-language",
@@ -3324,7 +3359,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "mmrv",
           "regret",
@@ -3372,7 +3407,12 @@
           "cs.RO",
           "cs.LG"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yifei Yuan",
+            "affiliation": "Department of Biomedical Engineering, New Jersey Institute of Technology, Newark, NJ 07102, USA"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3382,7 +3422,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "differentiable musculoskeletal world",
           "excess muscle effort",
@@ -3445,7 +3485,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "allocation cross-task transfer",
           "allows committed token",
@@ -3496,7 +3536,16 @@
           "cs.AI",
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yanshen Xie",
+            "affiliation": "Sun Yat-sen University"
+          },
+          {
+            "author": "Shicheng Yin",
+            "affiliation": "X-Era AI Lab"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3506,7 +3555,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "goal image",
           "basket",
@@ -3563,7 +3612,16 @@
           "cs.RO",
           "eess.SY"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yide Tao",
+            "affiliation": "Monash University, Melbourne, Australia"
+          },
+          {
+            "author": "Yichen Liu",
+            "affiliation": "RWTH Aachen University, Aachen, Germany"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3573,7 +3631,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "spatialbsf",
           "block-sparse featurisers",
@@ -3627,7 +3685,16 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Liantian Shan",
+            "affiliation": "University of Bristol INSAIT, Sofia University “St. Kliment Ohridski”"
+          },
+          {
+            "author": "Runyi Yang",
+            "affiliation": "University of Nottingham University of Bath Stanford University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3637,7 +3704,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "persistent task-driven world",
           "task-driven world expansion",
@@ -3685,7 +3752,20 @@
           "cs.LG",
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Haomin Luo",
+            "affiliation": "University of Cambridge"
+          },
+          {
+            "author": "Ersha Li",
+            "affiliation": "AI Lab"
+          },
+          {
+            "author": "",
+            "affiliation": "The Hong Kong University of Science and Technology"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3695,7 +3775,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "jumpy world",
           "one-step trap",
@@ -3752,7 +3832,32 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yutian Zhang",
+            "affiliation": "Zhejiang University"
+          },
+          {
+            "author": "Siyuan Ma",
+            "affiliation": "Tsinghua University"
+          },
+          {
+            "author": "Runhan Huang",
+            "affiliation": "The Hong Kong University of Science and Technology"
+          },
+          {
+            "author": "Hanyu Zhu",
+            "affiliation": "University of Southern California"
+          },
+          {
+            "author": "Yudong Gao",
+            "affiliation": "Shanghai Jiao Tong University"
+          },
+          {
+            "author": "Boshi Zhang",
+            "affiliation": "Shanghai Artificial Intelligence Laboratory"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3762,7 +3867,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "world-model planning",
           "active perception",
@@ -3812,7 +3917,20 @@
           "cs.CV",
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Moxu Duan",
+            "affiliation": "Beijing Jiaotong University"
+          },
+          {
+            "author": "Mengfei Gu",
+            "affiliation": "Zhongguancun Academy"
+          },
+          {
+            "author": "Jingwen Fu",
+            "affiliation": "Tsinghua University Project page"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3822,7 +3940,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "interactive video world",
           "swerve",
@@ -3879,7 +3997,36 @@
           "cs.AI",
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Hongjin Chen",
+            "affiliation": "Harbin Institute of Technology"
+          },
+          {
+            "author": "Liangwei Qin",
+            "affiliation": "Zhongguancun Academy"
+          },
+          {
+            "author": "Shaojie Ren",
+            "affiliation": "University of the Chinese Academy of Sciences"
+          },
+          {
+            "author": "Weicheng Feng",
+            "affiliation": "Shandong University"
+          },
+          {
+            "author": "Jingwen Sun",
+            "affiliation": "University of Science and Technology of China"
+          },
+          {
+            "author": "Zezhi Liu",
+            "affiliation": "Nankai University"
+          },
+          {
+            "author": "Liang Xu",
+            "affiliation": "Tsinghua University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3889,7 +4036,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "code front end",
           "navigation code world",
@@ -3949,7 +4096,12 @@
           "cs.CR",
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "StarCore Team",
+            "affiliation": "Metaordo & Tsinghua University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -3959,7 +4111,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "starcore",
           "state chain",
@@ -4009,7 +4161,20 @@
         "categories": [
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yuhao Yan",
+            "affiliation": "Zhejiang University"
+          },
+          {
+            "author": "Honghua Dong",
+            "affiliation": "University of Science and Technology of China"
+          },
+          {
+            "author": "Guo An",
+            "affiliation": "Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4019,7 +4184,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "training loss",
           "visual world",
@@ -4071,7 +4236,12 @@
           "cs.CV",
           "cs.SD"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Haozhuang Chi",
+            "affiliation": "Nanyang Technological University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4081,7 +4251,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "sound source grounding",
           "actlisten",
@@ -4135,7 +4305,36 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yakun Cui",
+            "affiliation": "The Hong Kong University of Science and Technology"
+          },
+          {
+            "author": "Bocheng Zeng",
+            "affiliation": "Shenlan Lab"
+          },
+          {
+            "author": "Wangchenhui Wu",
+            "affiliation": "Beijing University of Posts and Telecommunications"
+          },
+          {
+            "author": "Hang Du",
+            "affiliation": "Zhongguancun Laboratory"
+          },
+          {
+            "author": "Baijia Yu",
+            "affiliation": "University of Electronic Science and Technology of China"
+          },
+          {
+            "author": "Tiantian Geng",
+            "affiliation": "Southern University of Science and Technology"
+          },
+          {
+            "author": "Chenye Wang",
+            "affiliation": "Southern University of Science and Technology Correspondence"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4145,7 +4344,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "physical consistency",
           "against independent trajectories",
@@ -4203,7 +4402,16 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Tianyu Liu",
+            "affiliation": "The Hong Kong University of Science and Technology"
+          },
+          {
+            "author": "Kunming Luo",
+            "affiliation": "Tsinghua University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4213,7 +4421,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "generate once render",
           "once render multiple",
@@ -4265,7 +4473,16 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Chunzheng Li",
+            "affiliation": "Soochow University"
+          },
+          {
+            "author": "Jin Wang",
+            "affiliation": "City University of Hong Kong"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4275,7 +4492,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "w4 performance",
           "closed-loop success",
@@ -4336,7 +4553,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "environment scaling",
           "universal robot",
@@ -4384,7 +4601,12 @@
           "cs.LG",
           "cs.AI"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Behraj Khan",
+            "affiliation": "Institute of Business Administration (IBA), Karachi, Pakistan."
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4394,7 +4616,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "distribution shift",
           "agent actions shape",
@@ -4445,7 +4667,24 @@
           "cs.HC",
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Chanyeong Lim",
+            "affiliation": "Seoul National University, Seoul, Republic of Korea"
+          },
+          {
+            "author": "Sumin Lee",
+            "affiliation": "Department of Computer Science and Engineering"
+          },
+          {
+            "author": "Eunji Lee",
+            "affiliation": "Department of Civil, Urban and Environmental Engineering"
+          },
+          {
+            "author": "Hyuk-Jae Lee",
+            "affiliation": "Department of Mechanical Engineering"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4455,7 +4694,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "interactive video world",
           "scape",
@@ -4613,7 +4852,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "reduces active computation",
           "routing reduces active",
@@ -4679,7 +4918,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "temporally sparse",
           "achieving general purpose",
@@ -4726,7 +4965,12 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Haiyu Yang",
+            "affiliation": "Department of Animal Science, College of Agriculture and Life Sciences, Cornell University, Ithaca, NY, USA"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4736,7 +4980,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "openveil",
           "grounding dino",
@@ -4803,7 +5047,7 @@
           "arxiv"
         ],
         "listing_date": "2026-12-01",
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "appearance tokens",
           "geometric proxies",
@@ -4863,7 +5107,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "decentralized high-level policies",
           "against mobile opponents",
@@ -4918,7 +5162,40 @@
           "cs.AI",
           "cs.LG"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Jingyang Ou",
+            "affiliation": "Gaoling School of Artificial Intelligence, Renmin University of China"
+          },
+          {
+            "author": "Ziheng Chen",
+            "affiliation": "Beijing Key Laboratory of Research on Large Models and"
+          },
+          {
+            "author": "Hongzhou Zhu",
+            "affiliation": "Engineering Research Center of Next-Generation Intelligent"
+          },
+          {
+            "author": "Liangyu Yuan",
+            "affiliation": "Tsinghua University"
+          },
+          {
+            "author": "Yicheng Ji",
+            "affiliation": "Shanghai Jiao Tong University"
+          },
+          {
+            "author": "Wenbo Su",
+            "affiliation": "Zhejiang University"
+          },
+          {
+            "author": "Bo Zheng",
+            "affiliation": "Beijing Key Laboratory of Research on Large Models and Intelligent Governance"
+          },
+          {
+            "author": "Chongxuan Li",
+            "affiliation": "Engineering Research Center of Next-Generation Intelligent Search and Recommendation, MOE"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4928,7 +5205,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "causal self forcing",
           "causal teachers",
@@ -4976,7 +5253,12 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Alex Mitrevski",
+            "affiliation": "Division for Systems and Control, Department of Electrical Engineering, Chalmers University of Technology, Gothenburg, Sweden"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -4986,7 +5268,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "execution summary",
           "semantic envelope",
@@ -5041,7 +5323,20 @@
           "cs.AI",
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yifei Dong",
+            "affiliation": "assets/uw.png University of Washington"
+          },
+          {
+            "author": "Fengyi Wu",
+            "affiliation": "assets/icon_microsoft.pdf - Microsoft Research"
+          },
+          {
+            "author": "Yetong Sha",
+            "affiliation": "assets/gt.png Georgia Institute of Technology"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5051,7 +5346,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "action-observation consistency",
           "reciprocal world",
@@ -5106,7 +5401,20 @@
           "cs.RO",
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Jiaqi Li",
+            "affiliation": "The University of Warwick"
+          },
+          {
+            "author": "Guangming Wang",
+            "affiliation": "University of Cambridge"
+          },
+          {
+            "author": "Shuntian Zheng",
+            "affiliation": "Shanghai Jiao Tong University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5116,7 +5424,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "raag",
           "gripper--object geometry",
@@ -5168,7 +5476,28 @@
           "cs.LG",
           "math.OC"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Haoting Zhang",
+            "affiliation": "University of California, Berkeley Berkeley CA USA"
+          },
+          {
+            "author": "Yunduan Lin",
+            "affiliation": "The Chinese University of Hong Kong Hong Kong China"
+          },
+          {
+            "author": "Donglin Zhan",
+            "affiliation": "Columbia University New York NY USA"
+          },
+          {
+            "author": "Tong Wang",
+            "affiliation": "City University of Hong Kong Hong Kong China"
+          },
+          {
+            "author": "Chung-Piaw Teo",
+            "affiliation": "National University of Singapore Singapore"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5178,7 +5507,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "component learns",
           "specific application",
@@ -5238,7 +5567,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "evolving loop programs",
           "programs improve",
@@ -5391,7 +5720,16 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Yihao Hu",
+            "affiliation": "Westlake University"
+          },
+          {
+            "author": "Pan Wang",
+            "affiliation": "University of Science and Technology of China"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5401,7 +5739,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "relational state identification",
           "accuracy alone hides",
@@ -5454,7 +5792,12 @@
           "cs.CV",
           "cs.LG"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Zhewen He",
+            "affiliation": "New York University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5464,7 +5807,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "contact regimes",
           "cost grows",
@@ -5522,7 +5865,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "two pretrained world",
           "order gap",
@@ -5575,7 +5918,28 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Xiaowen Chang",
+            "affiliation": "University of Chinese Academy of Sciences"
+          },
+          {
+            "author": "Haoming Xu",
+            "affiliation": "Beihang University"
+          },
+          {
+            "author": "Yiqi Deng",
+            "affiliation": "Renmin University of China"
+          },
+          {
+            "author": "Yaqing Xu",
+            "affiliation": "Beijing Institute of Technology"
+          },
+          {
+            "author": "Xiurui Guo",
+            "affiliation": "Peking University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5585,7 +5949,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "wm advantage weight",
           "recal-vla",
@@ -5643,7 +6007,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "wms",
           "allows test-time world",
@@ -5696,7 +6060,20 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Haoran Shi",
+            "affiliation": "Harbin Institute of Technology, Shenzhen"
+          },
+          {
+            "author": "Zhixin Wu",
+            "affiliation": "South China University of Technology"
+          },
+          {
+            "author": "Chenxi Zheng",
+            "affiliation": "Singapore Management University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5706,7 +6083,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "surgical world",
           "future instrument",
@@ -5755,7 +6132,12 @@
           "cs.LG",
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Augustinos D. Saravanos",
+            "affiliation": "Massachusetts Institute of Technology"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5765,7 +6147,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "flowopt policy",
           "action sequences",
@@ -5820,7 +6202,24 @@
         "categories": [
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Chengzhi Wang",
+            "affiliation": "Zhejiang University"
+          },
+          {
+            "author": "Yuke Zhao",
+            "affiliation": "Monash University"
+          },
+          {
+            "author": "Zanyang Huang",
+            "affiliation": "DAMO Academy, Alibaba Group"
+          },
+          {
+            "author": "Zeyu Zhang",
+            "affiliation": "Hupan Lab"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5830,7 +6229,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "continuous action evaluation",
           "continuous action trajectories",
@@ -5882,7 +6281,24 @@
         "categories": [
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Xunheng Kuang",
+            "affiliation": "School of Vehicle and Mobility, Tsinghua University, Beijing, 100084, China"
+          },
+          {
+            "author": "Zongshun Tian",
+            "affiliation": "Tsinghua University, Beijing, 100084, China"
+          },
+          {
+            "author": "Mengfan Yuan",
+            "affiliation": "School of Computer Science, Northwestern Polytechnical University, Xi'an Shaanxi, 710129, China"
+          },
+          {
+            "author": "Congqi Cao",
+            "affiliation": "School of Mathematics and Statistics, Beijing Institute of Technology, Beijing, 100081, China"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5892,7 +6308,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "preference optimization",
           "cross-frame geometric",
@@ -5947,7 +6363,32 @@
           "cs.CV",
           "cs.RO"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Shu Han",
+            "affiliation": "University of Wisconsin--Madison"
+          },
+          {
+            "author": "Bohan Li",
+            "affiliation": "Shanghai Jiao Tong University"
+          },
+          {
+            "author": "Shuaiwei Wang",
+            "affiliation": "Jilin University"
+          },
+          {
+            "author": "Gen Li",
+            "affiliation": "Zhejiang University"
+          },
+          {
+            "author": "Hangyu Li",
+            "affiliation": "Wuhan University"
+          },
+          {
+            "author": "Yu Dong",
+            "affiliation": "AIR, Tsinghua University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -5957,7 +6398,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "generalized camera-action control",
           "joint embodied world",
@@ -6020,7 +6461,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "dexterous world",
           "interaction fidelity",
@@ -6071,7 +6512,16 @@
           "cs.CV",
           "cs.LG"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Shicheng Yin",
+            "affiliation": "Sun Yat-sen University"
+          },
+          {
+            "author": "Hao Li",
+            "affiliation": "X-Era AI Lab yinshch5, lihao323, , : github.com/HCPLab-SYSU/RU-WM"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -6081,7 +6531,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "coordinate keypoint cost",
           "but one may",
@@ -6132,7 +6582,16 @@
           "cs.RO",
           "cs.CV"
         ],
-        "affiliations": [],
+        "affiliations": [
+          {
+            "author": "Jingxing Li",
+            "affiliation": "Arizona State University"
+          },
+          {
+            "author": "Yongjae Lee",
+            "affiliation": "Johns Hopkins University"
+          }
+        ],
         "source": "interest_profile",
         "source_date": "2026-12-01",
         "listing_date": "2026-12-01",
@@ -6142,7 +6601,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "resolved",
         "keywords": [
           "actprune",
           "action-sensitive pruning",
@@ -6200,7 +6659,7 @@
         "sources": [
           "arxiv"
         ],
-        "affiliation_status": "pending",
+        "affiliation_status": "unresolved",
         "keywords": [
           "golewm",
           "object-centric",
