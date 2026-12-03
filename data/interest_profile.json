@@ -1,7 +1,7 @@
 {
   "version": 2,
   "created_at": "2026-06-02T00:00:00Z",
-  "updated_at": "2026-12-03T00:11:04+00:00",
+  "updated_at": "2026-12-03T04:54:41+00:00",
   "keywords": [
     {
       "term": "world model",
@@ -334,9 +334,9 @@
   ],
   "last_run": {},
   "runs": {
-    "daily-efb760f036672cb4caf65a74": {
-      "run_id": "daily-efb760f036672cb4caf65a74",
-      "generated_at": "2026-12-03T00:11:04+00:00",
+    "daily-e2f24b6ea73526538662a9dc": {
+      "run_id": "daily-e2f24b6ea73526538662a9dc",
+      "generated_at": "2026-12-03T04:54:41+00:00",
       "selected_ids": [
         "2612.00916",
         "2612.00190",
@@ -1288,6 +1288,186 @@
           "matched_keywords": [
             "world model"
           ]
+        },
+        "2611.41228": {
+          "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
+          "abstract": "Spatial answers do not uniquely determine the world they describe: two visual histories can agree on when a sink and a plant appeared together but not on which way the observer turned. Trained on one answer at a time, a model can therefore merge histories that other questions must tell apart, which we call query-induced state aliasing. We instead cast spatial representation learning as relational state identification: a representation should keep every distinction that a family of grounded operations needs. WorldIDE, an 8B vision-language model fine-tuned on four complementary relation families (categorical, metric, trajectory, and observer motion) with source-verifiable targets, improves mean accuracy on OST-Bench, UCS-Bench, and SIS-Bench by 13.25 points over its matched base model. Controlled history pairs show that WorldIDE better separates histories that differ in timing, and geometric probes find that models with similar accuracy can recover spatial quantities with different consistency. In short, relations teach what single answers leave out, and probes reveal what accuracy alone hides.",
+          "categories": [
+            "cs.CV"
+          ],
+          "keywords": [
+            "relational state identification",
+            "accuracy alone hides",
+            "answers leave out",
+            "appeared together but",
+            "better separates histories",
+            "call query-induced state"
+          ],
+          "matched_keywords": [
+            "world model"
+          ]
+        },
+        "2611.40797": {
+          "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
+          "abstract": "Modern generative models are getting better, which is normally accompanied by parameter up-scaling that gradually increases the deployment difficulty. Structural pruning is an effective solution to mitigate this issue but it often requires costly post-pruning recovery training (distillation or even further fine-tuning). To this end, we present XSP, a very efficient diffusion transformer-based structural compression framework. In this framework, we utilize a low-rank approximation to significantly reduce the AdaLN module parameters by 98.2%. We propose a dynamic programming-based heterogeneous pruning architecture determination for FFNs. We devise a local least-squares reconstruction-based weight recovery for lightning-fast parameter adaptation for pruned attention heads and FFNs. Without regular gradient-descent-based recovery training which is necessary in existing methods, our method achieves the most competitive results under a pruning ratio of up to 50%. On the Qwen-Image 1.0 pruning task, XSP ranks first on three out of five benchmarks. We also apply it to the recently open-sourced MiniMax-H3-Image (33B), where we obtain a 50%-pruned 16B model with negligible quality drop and no performance degradation according to the benchmarks. We hope XSP establishes a strong baseline for the pruning research community.",
+          "categories": [
+            "cs.CV"
+          ],
+          "keywords": [
+            "recovery training",
+            "structural pruning",
+            "xsp",
+            "adaln module parameters",
+            "costly post-pruning recovery",
+            "devise local least-squares"
+          ],
+          "matched_keywords": []
+        },
+        "2611.40798": {
+          "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+          "abstract": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
+          "categories": [
+            "cs.AI"
+          ],
+          "keywords": [
+            "part meshes",
+            "agentassemble",
+            "agent skill improve",
+            "agentassemble self-improvement framework",
+            "any human edit",
+            "articulated asset assembly"
+          ],
+          "matched_keywords": []
+        },
+        "2611.36706": {
+          "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+          "abstract": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves, its remaining failure modes and learning needs change, while a fixed harness continues to organize interaction, feedback, and optimization according to its original design, which can limit further improvement. To address this challenge, this paper introduces MemRSI, a framework for learning self-improving personal memory agents through recursive policy-harness evolution. MemRSI builds a multimodal Memory Environment with a structured Memory Bank, validated operations, source evidence, and outcome feedback; initializes the manager through Memory Policy Learning with SFT and State-Conditioned GRPO (SC-GRPO); and applies Recursive Policy-Harness Evolution, in which the manager diagnoses its own failures, revises the harness, and keeps a revision only when further learning improves memory utility. On three main multimodal long-term conversational memory benchmarks, MemRSI raises the average judge score by 8.6 points over the strongest controlled baseline. A policy trained only on Mem-Gallery also improves over its untrained manager in all seven unseen evaluation settings without adaptation, by up to 11.3 points. The benefits hold across 4B, 9B, and 27B memory managers and extend to diverse answer models, including proprietary LLMs such as GPT and Claude.",
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "keywords": [
+            "recursive policy-harness evolution",
+            "memrsi",
+            "memory policy",
+            "memory agents",
+            "memory management",
+            "agents through recursive"
+          ],
+          "matched_keywords": []
+        },
+        "2612.03216": {
+          "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+          "abstract": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across understanding, generation, and editing. To address the challenges of direct RGB prediction, we introduce a Dimension Bottleneck into the gated detail-residual pathway and append three Transformer blocks in the pixel prediction head. Furthermore, we construct a progressive training paradigm by incorporating Masked Image Reconstruction during pretraining and continuously co-training on instruction-based editing, which mitigates task conflicts, enables a smooth transfer from understanding to generation, and unlocks zero-shot generalization to multi-turn image editing. Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.",
+          "categories": [],
+          "keywords": [
+            "beers",
+            "pretrained vision-language",
+            "achieves state-of-the-art generation",
+            "append three transformer",
+            "auxiliary vae representations",
+            "beers achieves state-of-the-art"
+          ],
+          "matched_keywords": []
+        },
+        "2612.02557": {
+          "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+          "abstract": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
+          "categories": [],
+          "keywords": [
+            "neso-27b",
+            "robot-use agent",
+            "addition neso-27b shows",
+            "address sparse rewards",
+            "agent training showing",
+            "closed-loop robot manipulation"
+          ],
+          "matched_keywords": []
+        },
+        "2612.03900": {
+          "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+          "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B to improve Gemini-judged test-set video quality by 20.1% over the four-step initialization and 10.9% over the 50-step base model. Scaling further to 33B MiniMax-H3 for joint audio-video RL at NFE = 6, DiffusionPOND effectively reinforces the Pika initialization and achieves competitive performance among open-source few-step H3 models. Beyond bidirectional generators, DiffusionPOND also directly reinforces autoregressive video models, providing a simple and scalable RL framework across few-step generative paradigms. Project page: https://zhenglin-cheng.com/diffusion_pond",
+          "categories": [],
+          "keywords": [
+            "diffusionpond",
+            "few-step baselines",
+            "negative distributions",
+            "few-step generators",
+            "seven metrics",
+            "rl framework"
+          ],
+          "matched_keywords": []
+        },
+        "2611.30134": {
+          "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+          "abstract": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging. We introduce WASP (Weight Adaptation for Streaming Personalization), a recurrent framework that captures fine-grained preferences directly from raw user interactions and generates personalized LoRA adapters without expensive per-user optimization. Specifically, WASP achieves this by training a shared hypernetwork that maintains a compact user representation and outputs adapter weights in a single forward pass. As new interactions arrive, WASP updates this representation without reprocessing full interaction history, enabling continual adaptation with per-update costs independent of history length. Experiments on personalization benchmarks and chronological interaction streams show that WASP sustains high-quality personalization over long horizons under fixed compute and storage budgets. Together, these results support efficient streaming personalization and facilitate privacy-preserving on-device deployment.",
+          "categories": [],
+          "keywords": [
+            "wasp",
+            "streaming personalization",
+            "weight adaptation",
+            "arrive wasp updates",
+            "captures fine-grained preferences",
+            "chronological interaction streams"
+          ],
+          "matched_keywords": []
+        },
+        "2612.03426": {
+          "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+          "abstract": "World action models (WAMs) have demonstrated promising capabilities in robotic manipulation, yet their limited access to historical observations hinders performance on memory-dependent tasks. Retaining extensive history incurs substantial computational costs, while aggressive compression risks discarding crucial temporal dynamics and fine-grained spatial details. To address these challenges, we propose MemE-WAM, a memory-efficient world action model that combines multiscale visual context with latent transition (LT) supervision. Our multiscale representation preserves recent observations at higher spatiotemporal resolutions while progressively compressing distant history, enabling efficient long-term context modeling. Crucially, rather than jointly generating latent actions for policy inference, we employ a training-only latent-action expert to predict past and future transitions, shaping compressed historical representations to retain task-relevant spatiotemporal information without additional inference-time computation. Extensive experiments demonstrate strong performance on RMBench (87.0%), RoboMME (69.5%), and real-world manipulation tasks. For action-chunk inference, MemE-WAM achieves a 2.8times speedup over LingBot-VA by default and a 4.0times speedup when both models use the same optimizations. These results highlight the effectiveness of LT-supervised multiscale memory for efficient long-horizon robotic manipulation.",
+          "categories": [],
+          "keywords": [
+            "memory-efficient world action",
+            "latent transition",
+            "meme-wam",
+            "times speedup",
+            "multiscale",
+            "action-chunk inference meme-wam"
+          ],
+          "matched_keywords": []
+        },
+        "2612.04209": {
+          "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+          "abstract": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates page geometry for rectification and orders elements by jointly modeling successor and precedence relations. The recognition data are rebuilt around rare characters, ethnic-minority scripts, complex tables and formulas through decontaminated mining, consensus labeling, targeted synthesis and error-driven iteration. PaddleOCR-VL-1.8 scores 97.44 on OmniDocBench v1.6, 94.67 on Real5-OmniDocBench, 91.02 on the 17-language MDPBench and 91.18 on Wild-OmniDocBench, the highest among the specialized OCR models and general-purpose multimodal models we evaluate. It also ranks first on in-house tests of tables, ancient books, rare characters, text lines and text detection, reaches 0.868 (1-CER) on CMLOCRBench, eight Chinese ethnic-minority languages (strongest baseline 0.703), and parses 4.34 pages per second on a single A100 GPU, the fastest among the systems we time.",
+          "categories": [],
+          "keywords": [
+            "rare characters",
+            "paddleocr-vl-1",
+            "accuracy faster inference",
+            "ancient books rare",
+            "around rare characters",
+            "books rare characters"
+          ],
+          "matched_keywords": []
+        },
+        "2612.03165": {
+          "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+          "abstract": "Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require task-specific engineering, while teleoperation incurs substantial operator effort, limiting the behaviors available for learning and evaluation. We introduce DexUnison, a simulation benchmark comprising 100 tabletop tasks across diverse application settings, covering sustained in-hand manipulation and independent finger actuation within functional activities. Each task pairs demonstrations for policy learning with executable environments, configurable initial states, and task-specific evaluators. We propose DexFactory, an automated Data Engine coordinating scene construction, manipulation synthesis, and evaluator generation. Code-as-Policy (CaP) generates task objects and control programs from language prompts, while reference-guided reinforcement learning transforms retargeted human interactions from videos and 3D data into robot policies. These learned policies provide demonstrations and callable skills, connecting dexterous contact control with CaP's geometric reasoning and task sequencing. CaP incorporates a recursive self-improvement (RSI) mechanism, coupling within-task debugging with cross-task reuse of validated code and procedural knowledge to support incremental benchmark expansion. Evaluation of representative policies shows that DexUnison remains highly challenging, establishing a testbed for advancing reliable dexterous manipulation. The project page is available at https://dexunison.github.io/",
+          "categories": [],
+          "keywords": [
+            "dexunison",
+            "within functional",
+            "actuation within functional",
+            "advanced gripper-based manipulation",
+            "advancing reliable dexterous",
+            "application settings covering"
+          ],
+          "matched_keywords": []
+        },
+        "2612.04360": {
+          "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+          "abstract": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-conditioned policy that turns the execution horizon into an explicit runtime command across the integer range [2, H_{max}], including off-menu lengths never seen during training. We combine horizon-conditioned prefix learning across a sparse training menu with single-pass flow-map generation that preserves one-step inference at every requested length, and formulate a feasible-horizon deployment interface that separates horizon execution from external horizon selection. Evaluated across three policy backbones (A2A, Consistency Policy, and π_{0.5}) in simulation and on a physical Franka arm, our method matches or exceeds separately trained per-horizon specialists across all trained horizons while interpolating smoothly to untrained integer requests. Its single-pass generator runs 11-12x faster than ten-step flow sampling, eliminates zero-success regimes across varying conveyor speeds and latencies, and completes 59 of 60 physical trials under injected inference delays.",
+          "categories": [],
+          "keywords": [
+            "execution horizon",
+            "a2a consistency policy",
+            "action queue when",
+            "any execution horizon",
+            "anyh horizon-conditioned policy",
+            "backbones a2a consistency"
+          ],
+          "matched_keywords": []
         },
         "2611.41757": {
           "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
@@ -9878,8 +10058,8 @@
           "keywords": [
             "kotlin",
             "developer kotlin",
-            "every requested",
             "java",
+            "every requested",
             "pull requests",
             "migration"
           ],
@@ -13132,24 +13312,6 @@
             "world model"
           ]
         },
-        "2611.41228": {
-          "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
-          "abstract": "Spatial answers do not uniquely determine the world they describe: two visual histories can agree on when a sink and a plant appeared together but not on which way the observer turned. Trained on one answer at a time, a model can therefore merge histories that other questions must tell apart, which we call query-induced state aliasing. We instead cast spatial representation learning as relational state identification: a representation should keep every distinction that a family of grounded operations needs. WorldIDE, an 8B vision-language model fine-tuned on four complementary relation families (categorical, metric, trajectory, and observer motion) with source-verifiable targets, improves mean accuracy on OST-Bench, UCS-Bench, and SIS-Bench by 13.25 points over its matched base model. Controlled history pairs show that WorldIDE better separates histories that differ in timing, and geometric probes find that models with similar accuracy can recover spatial quantities with different consistency. In short, relations teach what single answers leave out, and probes reveal what accuracy alone hides.",
-          "categories": [
-            "cs.CV"
-          ],
-          "keywords": [
-            "relational state identification",
-            "accuracy alone hides",
-            "answers leave out",
-            "appeared together but",
-            "better separates histories",
-            "call query-induced state"
-          ],
-          "matched_keywords": [
-            "world model"
-          ]
-        },
         "2611.41523": {
           "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
           "abstract": "Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceable scene graph representation that grounds dictionary units in spatial entities and quantifies relational fidelity. Extracting spatially coherent concepts remains challenging: Block-Sparse Featurisers (BSFs) group correlated directions into multi-dimensional blocks, but reconstruct tokens independently without coupling object representations across neighbouring tokens. We therefore propose Spatial Block-Sparse Featurisers (spatialBSF), which pairs spatial decoding across neighbouring tokens with residual refinement, updating block selection and coefficients from reconstruction error. We evaluate spatialBSF on NAVSIM across three frozen DWMs: DriveWAM, SimWAM, and DriveLaW. We also contribute multi-layer activation datasets and trained SAE and BSF checkpoints, paired with EARS-Graph semantic references and evaluation code, to support future research on mechanistic interpretability of DWMs. Our eleven-task EARS benchmark evaluates dictionary-unit localisation and the accessibility of relations and object states. spatialBSF achieves the highest mean activation reconstruction fidelity, while EARS rankings vary by dataset and readout. Finally, interventions on spatialBSF blocks shortlisted using EARS-Graph prevent simulated at-fault collisions in two selected SimWAM fitting scenes.",
@@ -15635,8 +15797,8 @@
           ],
           "keywords": [
             "compact working representation",
-            "recent observations",
             "working latent",
+            "recent observations",
             "agent must render",
             "alone moving historical",
             "bank stores historical"
@@ -19386,22 +19548,6 @@
             "ct vision-language",
             "aucs",
             "cts"
-          ],
-          "matched_keywords": []
-        },
-        "2611.40797": {
-          "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
-          "abstract": "Modern generative models are getting better, which is normally accompanied by parameter up-scaling that gradually increases the deployment difficulty. Structural pruning is an effective solution to mitigate this issue but it often requires costly post-pruning recovery training (distillation or even further fine-tuning). To this end, we present XSP, a very efficient diffusion transformer-based structural compression framework. In this framework, we utilize a low-rank approximation to significantly reduce the AdaLN module parameters by 98.2%. We propose a dynamic programming-based heterogeneous pruning architecture determination for FFNs. We devise a local least-squares reconstruction-based weight recovery for lightning-fast parameter adaptation for pruned attention heads and FFNs. Without regular gradient-descent-based recovery training which is necessary in existing methods, our method achieves the most competitive results under a pruning ratio of up to 50%. On the Qwen-Image 1.0 pruning task, XSP ranks first on three out of five benchmarks. We also apply it to the recently open-sourced MiniMax-H3-Image (33B), where we obtain a 50%-pruned 16B model with negligible quality drop and no performance degradation according to the benchmarks. We hope XSP establishes a strong baseline for the pruning research community.",
-          "categories": [
-            "cs.CV"
-          ],
-          "keywords": [
-            "recovery training",
-            "structural pruning",
-            "xsp",
-            "adaln module parameters",
-            "costly post-pruning recovery",
-            "devise local least-squares"
           ],
           "matched_keywords": []
         },
@@ -24818,22 +24964,6 @@
           ],
           "matched_keywords": []
         },
-        "2611.40798": {
-          "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
-          "abstract": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
-          "categories": [
-            "cs.AI"
-          ],
-          "keywords": [
-            "part meshes",
-            "agentassemble",
-            "agent skill improve",
-            "agentassemble self-improvement framework",
-            "any human edit",
-            "articulated asset assembly"
-          ],
-          "matched_keywords": []
-        },
         "2611.40821": {
           "title": "Wattribution: Every Joule, Every Layer - Tracing and Predicting the Energy of Language Models",
           "abstract": "Choosing or deploying a language model requires knowing its energy consumption in advance. Layer-wise estimators predict it from the architecture, but are trained on layers measured in isolation, under GPU conditions that differ from those of the complete model. We introduce Wattribution, a protocol and tool that attributes the energy of a language model to each of its layers within its actual execution, building on the buffer of timestamped NVML power samples, which we characterize for the first time to our knowledge on nine GPUs from Turing to Blackwell, and which provides a new reading every 20 ms instead of a one-second average. Using Wattribution, we collect nearly 34M per-layer values from 11 language models (0.6B to 8B parameters) over 1,548 model--configuration runs; these values are repeatable, add up to the energy of the full generation without any correction factor, and show that the prefill can account for two thirds of the energy of a run with long prompts. A lightweight layer-wise estimator trained on these measurements predicts the energy of a language model from its configuration alone, with a median absolute percentage error of 4.8% on unseen configurations, 13.1% on language models never seen during training, and 16.9% on unseen model families.",
@@ -30174,12 +30304,12 @@
             "cs.RO"
           ],
           "keywords": [
-            "end-effector",
             "adaptive robot simulation",
             "arm links below",
             "arm reaches body",
             "camera poses render",
-            "condition tokens together"
+            "condition tokens together",
+            "dof franka fr3"
           ],
           "matched_keywords": []
         },
@@ -41451,8 +41581,8 @@
           ],
           "keywords": [
             "cot synthesis",
-            "agent training",
             "cot-factory",
+            "agent training",
             "accessible internal reasoning",
             "advancing inverse cot",
             "alongside action-conditioned guidance"
@@ -43275,24 +43405,6 @@
             "dllms",
             "against responses generated",
             "against three capability-matched"
-          ],
-          "matched_keywords": []
-        },
-        "2611.36706": {
-          "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-          "abstract": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves, its remaining failure modes and learning needs change, while a fixed harness continues to organize interaction, feedback, and optimization according to its original design, which can limit further improvement. To address this challenge, this paper introduces MemRSI, a framework for learning self-improving personal memory agents through recursive policy-harness evolution. MemRSI builds a multimodal Memory Environment with a structured Memory Bank, validated operations, source evidence, and outcome feedback; initializes the manager through Memory Policy Learning with SFT and State-Conditioned GRPO (SC-GRPO); and applies Recursive Policy-Harness Evolution, in which the manager diagnoses its own failures, revises the harness, and keeps a revision only when further learning improves memory utility. On three main multimodal long-term conversational memory benchmarks, MemRSI raises the average judge score by 8.6 points over the strongest controlled baseline. A policy trained only on Mem-Gallery also improves over its untrained manager in all seven unseen evaluation settings without adaptation, by up to 11.3 points. The benefits hold across 4B, 9B, and 27B memory managers and extend to diverse answer models, including proprietary LLMs such as GPT and Claude.",
-          "categories": [
-            "cs.CL",
-            "cs.AI",
-            "cs.LG"
-          ],
-          "keywords": [
-            "recursive policy-harness evolution",
-            "memrsi",
-            "memory policy",
-            "memory agents",
-            "memory management",
-            "agents through recursive"
           ],
           "matched_keywords": []
         },
@@ -45824,12 +45936,12 @@
             "cs.LG"
           ],
           "keywords": [
-            "online rl framework",
+            "online rl",
             "during online rl",
+            "online rl framework",
             "full vla",
             "vla fine-tuning",
-            "single layer",
-            "action distribution used"
+            "single layer"
           ],
           "matched_keywords": []
         },
@@ -54312,8 +54424,8 @@
             "task update benchmark",
             "update benchmark dtu-bench",
             "instruction changes",
-            "robotic manipulation",
-            "during execution"
+            "during execution",
+            "robotic manipulation"
           ],
           "matched_keywords": []
         },
@@ -54634,9 +54746,9 @@
           ],
           "keywords": [
             "cause-and-effect-aware graph-based agent",
-            "multi-turn image editing",
             "physically plausible multi-turn",
             "plausible multi-turn image",
+            "multi-turn image editing",
             "physical consequences",
             "real-world benchmark"
           ],
@@ -55008,9 +55120,9 @@
             "cs.CV"
           ],
           "keywords": [
-            "document parsing",
             "joint table",
             "layout reconstruction",
+            "document parsing",
             "liteparse",
             "ocria-nano-1",
             "ocr"
